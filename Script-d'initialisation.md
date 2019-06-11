@@ -1,0 +1,5 @@
+# Objectifs
+
+Les différents outils produits pour l'add-on SIMFEN utilisent certaines fonctions, outils et balises qui peuvent être considérées comme générique dans ce projet. Au départ, ceux-ci étaient intégrés dans chacun des outils, dans l'éventualité où l'utilisateur ne chargeait que certaines fonctions. Cependant, il a été décidé de simplifier les outils aux fonctions propres à ceux-ci. Ainsi, les fonctions permettant de modifier l'interface par défaut du MViewer, mais aussi concernant l'initialisation des balises d'affichages (div des graphiques, initialisation de la barre de progression, etc...) ont été intégrés dans une "couche" d'initialisation. Etant donné son objectif d'initialisation, elle s'auto-supprime juste après sinon elle apparait dans la liste des couches disponibles.
+
+Voici le code de cette couche d'initialisation [__initSimfen.js__](../customcontrols/initSimfen.js).
