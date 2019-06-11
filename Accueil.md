@@ -4,6 +4,4 @@ Ce projet emploie les travaux de thèse d'Alban de Lavenne concernant la modéli
 
 Pour une utilisation simplifiée de ces outils, une application web a été développée sous forme d'add-on pour le [MViewer](https://github.com/geobretagne/mviewer). Cette forge github contient cet add-on exclusivement, l'ensemble des scripts du service OGC WPS (PyWPS, modélisation, etc...) se trouvent sur une forge privée.
 
-Cette documentation reprend les informations indiquées dans le fichier README.md tout en affinant certains détails pour comprendre le fonctionnement de cet add-on orienté OGC WPS afin d'employer ces travaux dans d'autres contextes.
-
-Voici le lien permettant d'accéder au service web développé : [Portail web SIMFEN](http://bit.do/simfen)
+Cette documentation a pour objectif de présenter plus en détail le fonctionnement de cet add-on. Cela correspond à du code, le fonctionnement de l'add-on et les choix qui ont été effectués en ce sens, les limites et le potentiel du MViewer et du Javascript pour intéragir avec un service web. De cette manière, il est plus simple à reproduire/utiliser/contribuer à cet add-on et à l'adapter dans un autre domaine d'application.
